@@ -21,6 +21,8 @@ const UI = {
     tutti: 'Tutti i moduli',
     footer: 'Progetto aperto e modulare: ogni teoria o esperimento è un modulo a sé.',
     comeAggiungere: 'Come aggiungere un modulo',
+    installa: '⬇︎ Installa',
+    iosHint: 'Per installarla su iPhone o iPad: tocca Condividi, poi «Aggiungi alla schermata Home».',
   },
   en: {
     titolo: 'Quantum physics',
@@ -39,6 +41,8 @@ const UI = {
     tutti: 'All modules',
     footer: 'Open, modular project: every theory or experiment is a self-contained module.',
     comeAggiungere: 'How to add a module',
+    installa: '⬇︎ Install',
+    iosHint: 'To install it on iPhone or iPad: tap Share, then "Add to Home Screen".',
   },
 };
 
@@ -77,7 +81,9 @@ function setLang(lang) {
   document.documentElement.lang = lang;
   document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.lang === lang));
   $('#brand-title').textContent = tr().titolo;
-  $('#footer').innerHTML = `${escapeHtml(tr().footer)} · <a href="https://github.com/ProgectRL/fisica-quantistica#readme">${escapeHtml(tr().comeAggiungere)}</a>`;
+  $('#footer').innerHTML = `${escapeHtml(tr().footer)} · <a href="https://github.com/ProgectRL/fisica-quantistica#readme">${escapeHtml(tr().comeAggiungere)}</a>` +
+    (isIOS() && !isStandalone() ? `<p class="ios-hint">📲 ${escapeHtml(tr().iosHint)}</p>` : '');
+  $('#installa').textContent = tr().installa;
   buildSidebar();
   route();
 }
@@ -188,7 +194,34 @@ function route() {
   window.scrollTo(0, 0);
 }
 
+// --- Installazione come app (PWA) ---
+const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+  (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+let richiestaInstallazione = null;
+
+function preparaInstallazione() {
+  // Android e browser desktop basati su Chromium: mostra il pulsante "Installa"
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    richiestaInstallazione = e;
+    $('#installa').hidden = false;
+  });
+  $('#installa').addEventListener('click', async () => {
+    if (!richiestaInstallazione) return;
+    richiestaInstallazione.prompt();
+    await richiestaInstallazione.userChoice;
+    richiestaInstallazione = null;
+    $('#installa').hidden = true;
+  });
+  window.addEventListener('appinstalled', () => { $('#installa').hidden = true; });
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').catch((e) => console.warn('Service worker non registrato', e));
+  }
+}
+
 async function init() {
+  preparaInstallazione();
   document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
   $('#menu-btn').addEventListener('click', () => {
     const open = $('#sidebar').classList.toggle('open');

@@ -72,6 +72,15 @@ python3 -m http.server 8000
 
 poi apri http://localhost:8000.
 
+## Installarla come app
+
+È una PWA: si installa dal browser, senza passare dagli store, e funziona anche offline.
+- **Android (Chrome)**: pulsante «Installa» in alto, oppure menu ⋮ → «Installa app».
+- **iPhone/iPad (Safari)**: Condividi → «Aggiungi alla schermata Home».
+- **Computer (Chrome/Edge)**: icona di installazione nella barra degli indirizzi.
+
+Il file `sw.js` salva l'app e tutti i moduli elencati in `moduli.json`. Gli aggiornamenti arrivano da soli alla visita successiva. Se cambi la struttura dei file, aumenta `VERSIONE` in `sw.js`.
+
 ## Pubblicazione
 
 Il sito è pubblicato con GitHub Pages dal ramo `main`, cartella principale. Ogni modifica caricata su `main` va online in un paio di minuti.
