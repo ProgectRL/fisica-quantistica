@@ -1,0 +1,69 @@
+{
+  "moduli": [
+    {
+      "id": "doppia-fenditura",
+      "tipo": "esperimento",
+      "livello": "base",
+      "icona": "🌊",
+      "simulazione": true,
+      "titolo": { "it": "Doppia fenditura", "en": "Double slit" },
+      "sommario": {
+        "it": "Elettroni sparati uno alla volta formano frange d'interferenza, come un'onda. Finché non guardi da dove passano.",
+        "en": "Electrons fired one at a time build up interference fringes, like a wave. Until you look at which slit they pass."
+      },
+      "collegati": ["indeterminazione", "stern-gerlach"]
+    },
+    {
+      "id": "stern-gerlach",
+      "tipo": "esperimento",
+      "livello": "intermedio",
+      "icona": "🧲",
+      "simulazione": true,
+      "titolo": { "it": "Esperimento di Stern-Gerlach", "en": "Stern–Gerlach experiment" },
+      "sommario": {
+        "it": "Un fascio di atomi d'argento si divide in due soli punti: lo spin è quantizzato.",
+        "en": "A beam of silver atoms splits into just two spots: spin is quantised."
+      },
+      "collegati": ["entanglement", "esclusione-pauli"]
+    },
+    {
+      "id": "entanglement",
+      "tipo": "esperimento",
+      "livello": "avanzato",
+      "icona": "🔗",
+      "simulazione": true,
+      "titolo": { "it": "Entanglement e disuguaglianze di Bell", "en": "Entanglement and Bell inequalities" },
+      "sommario": {
+        "it": "Due particelle lontane restano correlate più di quanto permetta qualsiasi teoria classica locale.",
+        "en": "Two distant particles stay correlated more strongly than any local classical theory allows."
+      },
+      "collegati": ["stern-gerlach", "indeterminazione"]
+    },
+    {
+      "id": "indeterminazione",
+      "tipo": "teoria",
+      "livello": "base",
+      "icona": "🎯",
+      "simulazione": true,
+      "titolo": { "it": "Principio di indeterminazione", "en": "Uncertainty principle" },
+      "sommario": {
+        "it": "Più stringi la posizione, più si allarga la quantità di moto: è la natura ondulatoria della materia.",
+        "en": "The tighter the position, the wider the momentum: a consequence of the wave nature of matter."
+      },
+      "collegati": ["doppia-fenditura"]
+    },
+    {
+      "id": "esclusione-pauli",
+      "tipo": "teoria",
+      "livello": "intermedio",
+      "icona": "🚫",
+      "simulazione": true,
+      "titolo": { "it": "Principio di esclusione di Pauli", "en": "Pauli exclusion principle" },
+      "sommario": {
+        "it": "Due elettroni non possono stare nello stesso stato quantico: per questo esiste la tavola periodica.",
+        "en": "No two electrons can share the same quantum state: that is why the periodic table exists."
+      },
+      "collegati": ["stern-gerlach"]
+    }
+  ]
+}
