@@ -89,6 +89,7 @@ main th, main td { border: 1px solid var(--line); padding: 6px 10px; }
   background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 7px 14px;
   font-weight: 600; cursor: pointer; font-size: .9rem;
 }
+.sim button:disabled, .sim input:disabled { opacity: .4; cursor: default; }
 .sim button.sec { background: none; border: 1px solid var(--line); color: var(--text); }
 .sim-readout { font-size: .92rem; color: var(--muted); margin-top: 8px; font-variant-numeric: tabular-nums; }
 .sim-readout b { color: var(--text); }

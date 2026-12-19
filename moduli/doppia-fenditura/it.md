@@ -6,11 +6,13 @@ Si sparano elettroni, **uno alla volta**, contro una parete con due fessure sott
 
 ## Spiegazione
 
-**Con le palline** (fisica classica) ci aspetteremmo due mucchi sullo schermo, uno dietro ogni fessura.
+Richard Feynman spiegava l'esperimento in tre tempi, e la simulazione qui sotto li ripropone tutti e tre: basta scegliere che cosa sparare.
 
-**Con le onde** (per esempio onde nell'acqua o luce) le due fessure diventano due sorgenti. Dove le creste si sommano si ha un massimo, dove una cresta incontra un ventre si annullano: compaiono le frange d'interferenza.
+**1. Con i proiettili** (o le palline). Ogni proiettile passa da **una sola** fessura e arriva tutto intero, in un punto. Sullo schermo si formano due mucchi, uno dietro ogni fessura, e la distribuzione totale è semplicemente la **somma** delle due: $P_{12} = P_1 + P_2$. Nessuna frangia.
 
-**Con gli elettroni** succedono entrambe le cose insieme:
+**2. Con le onde d'acqua.** L'onda passa da **entrambe** le fessure, che diventano due nuove sorgenti. Dove le creste si incontrano l'onda si rinforza, dove una cresta incontra un ventre si annulla: compaiono le frange d'interferenza. L'energia arriva in modo **continuo**, con un'intensità che può avere qualsiasi valore. Qui non si sommano le intensità ma le **altezze** delle onde, e poi si fa il quadrato.
+
+**3. Con gli elettroni** succedono entrambe le cose insieme:
 
 1. ogni elettrone arriva in **un punto preciso**, come una particella;
 2. il punto in cui arriva è **casuale**, ma la probabilità segue la figura d'interferenza, come un'onda.
@@ -25,6 +27,7 @@ La meccanica quantistica descrive l'elettrone con una **funzione d'onda** $\psi$
 
 Prova a:
 
+- confrontare le tre versioni dal menu **«Che cosa spariamo?»**: i proiettili fanno due mucchi, le onde d'acqua fanno frange continue, gli elettroni arrivano a puntini ma disegnano le frange;
 - lasciare la velocità bassa e guardare i puntini comparire a caso, finché le frange emergono da sole;
 - cambiare la **distanza tra le fessure**: più sono lontane, più le frange si stringono;
 - cambiare la **lunghezza d'onda**: onde più corte (blu) danno frange più fitte;

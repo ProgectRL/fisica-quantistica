@@ -6,11 +6,13 @@ Electrons are fired, **one at a time**, at a wall with two narrow slits. Each el
 
 ## Explanation
 
-**With balls** (classical physics) we would expect two piles on the screen, one behind each slit.
+Richard Feynman told the story in three acts, and the simulation below lets you replay all three: just choose what to fire.
 
-**With waves** (water waves or light) the two slits act as two sources. Where crests add up there is a maximum; where a crest meets a trough they cancel. Interference fringes appear.
+**1. With bullets** (or balls). Each bullet goes through **one** slit and arrives whole, at a single point. Two piles form on the screen, one behind each slit, and the total is simply their **sum**: $P_{12} = P_1 + P_2$. No fringes.
 
-**With electrons** both things happen at once:
+**2. With water waves.** The wave goes through **both** slits, which become two new sources. Where crests meet the wave grows; where a crest meets a trough it cancels: interference fringes appear. Energy arrives **continuously**, with an intensity that can take any value. Here it is not intensities that add up but wave **heights**, which are then squared.
+
+**3. With electrons** both things happen at once:
 
 1. each electron lands at **one precise point**, like a particle;
 2. where it lands is **random**, but the probability follows the interference pattern, like a wave.
@@ -25,6 +27,7 @@ Quantum mechanics describes the electron with a **wave function** $\psi$. At the
 
 Try to:
 
+- compare the three versions from the **"What do we fire?"** menu: bullets make two piles, water waves make continuous fringes, electrons arrive as dots yet draw the fringes;
 - keep the rate low and watch dots appear at random until the fringes emerge by themselves;
 - change the **slit separation**: the further apart, the narrower the fringes;
 - change the **wavelength**: shorter (blue) waves give denser fringes;

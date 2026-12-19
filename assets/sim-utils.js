@@ -113,7 +113,7 @@ export function ciclo(elemento, fn) {
   let prima = performance.now();
   function passo(ora) {
     if (!elemento.isConnected) return;
-    fn(Math.min((ora - prima) / 1000, 0.1));
+    fn(Math.max(0, Math.min((ora - prima) / 1000, 0.1)));
     prima = ora;
     requestAnimationFrame(passo);
   }
