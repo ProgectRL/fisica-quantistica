@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160">
+<defs>
+<linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b18"/><stop offset="1" stop-color="#111c42"/></linearGradient>
+<pattern id="gr" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#38e8ff" stroke-opacity=".07"/></pattern>
+<filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="320" height="160" fill="url(#sf)"/><rect width="320" height="160" fill="url(#gr)"/>
+<path d="M95,60 L225,60 L225,140 L95,140 Z" fill="#0b1226" stroke="#ffc53d" stroke-width="2.5" filter="url(#gl)"/><path d="M95,60 L125,36 L255,36 L225,60" fill="none" stroke="#ffc53d" stroke-width="2" filter="url(#gl)"/><path d="M225,140 L255,116 L255,36" fill="none" stroke="#ffc53d" stroke-width="2" filter="url(#gl)"/><g fill="none" stroke-width="2.5" filter="url(#gl)"><path d="M140,128 Q140,96 160,94 Q180,96 180,128" stroke="#3dffa2"/><path d="M146,96 L144,78 L154,88 L166,88 L176,78 L174,96" stroke="#3dffa2"/></g><g fill="none" stroke-width="2" stroke-dasharray="3 3" opacity=".8" filter="url(#gl)" transform="translate(6,-4)"><path d="M140,128 Q140,96 160,94 Q180,96 180,128" stroke="#ff5ad8"/><path d="M146,96 L144,78 L154,88 L166,88 L176,78 L174,96" stroke="#ff5ad8"/></g><text x="160" y="28" fill="#38e8ff" font-family="serif" font-size="15" text-anchor="middle" filter="url(#gl)">|vivo⟩ + |morto⟩</text><circle cx="112" cy="76" r="5" fill="#ff5ad8" filter="url(#gl)"/>
+</svg>

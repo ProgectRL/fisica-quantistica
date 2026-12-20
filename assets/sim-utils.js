@@ -11,7 +11,7 @@ export function colori() {
   const cs = getComputedStyle(document.documentElement);
   const v = (n) => cs.getPropertyValue(n).trim();
   return { bg: v('--bg'), card: v('--card'), line: v('--line'), text: v('--text'), muted: v('--muted'),
-    accent: v('--accent'), accent2: v('--accent2'), ok: v('--ok'), bad: v('--bad') };
+    accent: v('--accent'), accent2: v('--accent2'), accent3: v('--accent3'), ok: v('--ok'), bad: v('--bad') };
 }
 
 /** Crea un canvas nitido anche su schermi ad alta densità. */
