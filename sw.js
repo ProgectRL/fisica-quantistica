@@ -2,12 +2,14 @@
 // Strategia "stale-while-revalidate": risponde subito con la copia salvata
 // e intanto scarica la versione nuova, che verrà usata alla visita successiva.
 // Cambia VERSIONE per forzare la pulizia completa della cache.
-const VERSIONE = 'fq-v1';
+const VERSIONE = 'fq-v2';
 
 const BASE = [
   './',
   'index.html',
   'moduli.json',
+  'glossario.json',
+  'linea-tempo.json',
   'manifest.webmanifest',
   'assets/app.js',
   'assets/sim-utils.js',
@@ -52,6 +54,8 @@ self.addEventListener('install', (event) => {
       const file = moduli.flatMap((m) => [
         `moduli/${m.id}/it.md`, `moduli/${m.id}/en.md`,
         ...(m.simulazione ? [`moduli/${m.id}/sim.js`] : []),
+        ...(m.copertina ? [`moduli/${m.id}/${m.copertina}`] : []),
+        ...(m.quiz ? [`moduli/${m.id}/quiz.json`] : []),
       ]);
       await Promise.all(file.map((f) => cache.add(f).catch(() => {})));
     } catch (e) { /* senza rete: i moduli verranno salvati alla prima visita */ }

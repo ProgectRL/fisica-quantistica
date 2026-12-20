@@ -28,6 +28,8 @@ Lo spin lungo Z e lo spin lungo X sono grandezze **incompatibili**, come posizio
 
 Scegli un esperimento dal menu e invia gli atomi. Poi prova la modalità **libera**: con un angolo $\theta$ tra due magneti, la frazione che passa "su" è $\cos^2(\theta/2)$. A 90° è metà, a 180° è zero.
 
+:::approfondito
+
 ## Formule essenziali
 
 Forza su un momento magnetico $\mu_z$ in un campo non uniforme:
@@ -45,6 +47,8 @@ $$|{+x}\rangle = \frac{1}{\sqrt 2}\left(|{+z}\rangle + |{-z}\rangle\right)$$
 Probabilità di passare "su" in un magnete ruotato di $\theta$ rispetto al precedente:
 
 $$P(+) = \cos^2\frac{\theta}{2}$$
+
+:::
 
 ## Un po' di storia
 

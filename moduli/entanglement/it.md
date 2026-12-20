@@ -35,6 +35,8 @@ Il grafico mostra la correlazione $E$ (da −1 = sempre opposti a +1 = sempre ug
 
 Prova a misurare 10 000 coppie con gli **angoli ottimali** (0°, 90°, 45°, 135°): il modello classico si ferma a $|S| \approx 2$, la meccanica quantistica arriva a circa 2,83. Poi sposta gli angoli e cerca di far violare la disuguaglianza al modello classico: non ci riuscirai.
 
+:::approfondito
+
 ## Formule essenziali
 
 Stato di singoletto:
@@ -50,6 +52,8 @@ Parametro CHSH:
 $$S = E(a,b) - E(a,b') + E(a',b) + E(a',b')$$
 
 Variabili nascoste locali: $|S|\le 2$. Meccanica quantistica: $|S| \le 2\sqrt 2$ (limite di Tsirelson).
+
+:::
 
 ## Un po' di storia
 

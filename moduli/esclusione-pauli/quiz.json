@@ -1,0 +1,66 @@
+{
+ "it": [
+  {
+   "d": "Che cosa vieta il principio di esclusione di Pauli?",
+   "r": [
+    "Che due elettroni stiano nello stesso atomo",
+    "Che due elettroni abbiano lo stesso stato quantico",
+    "Che un elettrone cambi livello"
+   ],
+   "ok": 1,
+   "perche": "Due elettroni non possono avere tutti e quattro i numeri quantici uguali."
+  },
+  {
+   "d": "Quanti elettroni possono stare al massimo in un orbitale?",
+   "r": [
+    "Uno",
+    "Due, con spin opposti",
+    "Otto"
+   ],
+   "ok": 1,
+   "perche": "Stesso orbitale, quindi devono differire nello spin."
+  },
+  {
+   "d": "A quali particelle si applica il principio?",
+   "r": [
+    "Ai fermioni, come elettroni, protoni e neutroni",
+    "Ai bosoni, come i fotoni",
+    "A tutte le particelle"
+   ],
+   "ok": 0,
+   "perche": "I bosoni invece possono stare in tanti nello stesso stato."
+  }
+ ],
+ "en": [
+  {
+   "d": "What does the Pauli exclusion principle forbid?",
+   "r": [
+    "Two electrons in the same atom",
+    "Two electrons in the same quantum state",
+    "An electron changing level"
+   ],
+   "ok": 1,
+   "perche": "Two electrons cannot share all four quantum numbers."
+  },
+  {
+   "d": "How many electrons can an orbital hold at most?",
+   "r": [
+    "One",
+    "Two, with opposite spins",
+    "Eight"
+   ],
+   "ok": 1,
+   "perche": "Same orbital, so they must differ in spin."
+  },
+  {
+   "d": "Which particles does the principle apply to?",
+   "r": [
+    "Fermions, such as electrons, protons and neutrons",
+    "Bosons, such as photons",
+    "All particles"
+   ],
+   "ok": 0,
+   "perche": "Bosons, by contrast, can crowd into the same state."
+  }
+ ]
+}

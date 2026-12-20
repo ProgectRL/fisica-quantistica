@@ -40,6 +40,8 @@ In a **white dwarf** electrons are packed so tightly that, unable to all sit in 
 
 Move the slider from hydrogen (Z = 1) to krypton (Z = 36) and watch the orbitals fill up. Look at chromium (24) and copper (29), which are exceptions. Then **switch off the Pauli principle** and see what would happen.
 
+:::approfondito
+
 ## Key formulas
 
 Maximum number of electrons in shell $n$:
@@ -51,6 +53,8 @@ For two identical fermions the wave function changes sign when the particles are
 $$\psi(x_1, x_2) = -\,\psi(x_2, x_1)$$
 
 If both fermions were in the same state $\phi$, we would get $\psi = \phi(x_1)\phi(x_2) - \phi(x_2)\phi(x_1) = 0$: the state does not exist. That is the exclusion principle.
+
+:::
 
 ## A bit of history
 

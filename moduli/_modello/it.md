@@ -12,9 +12,13 @@ Il racconto completo, con esempi e collegamenti ad altri moduli, per esempio [do
 
 Che cosa provare con la simulazione.
 
+:::approfondito
+
 ## Formule essenziali
 
 $$E = h\nu$$
+
+:::
 
 ## Un po' di storia
 

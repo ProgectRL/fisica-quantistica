@@ -11,7 +11,7 @@ export function colori() {
   const cs = getComputedStyle(document.documentElement);
   const v = (n) => cs.getPropertyValue(n).trim();
   return { bg: v('--bg'), card: v('--card'), line: v('--line'), text: v('--text'), muted: v('--muted'),
-    accent: v('--accent'), accent2: v('--accent2'), ok: v('--ok'), bad: v('--bad') };
+    accent: v('--accent'), accent2: v('--accent2'), accent3: v('--accent3'), ok: v('--ok'), bad: v('--bad') };
 }
 
 /** Crea un canvas nitido anche su schermi ad alta densità. */
@@ -107,13 +107,18 @@ export function lettura(parent) {
 
 /**
  * Ciclo di animazione che si ferma da solo quando l'elemento esce dalla pagina
- * (cioè quando l'utente apre un altro modulo).
+ * (cioè quando l'utente apre un altro modulo). Il tempo dt passato a fn è già
+ * moltiplicato per la velocità scelta dall'utente (rallentatore o pausa).
  */
 export function ciclo(elemento, fn) {
   let prima = performance.now();
+  // velocità scelta con i pulsanti "Rallenta" e "Pausa" del riquadro (1, 0,25 oppure 0)
+  const riquadro = elemento.closest('.sim') || elemento;
+  riquadro.dataset.animata = '1';
   function passo(ora) {
     if (!elemento.isConnected) return;
-    fn(Math.max(0, Math.min((ora - prima) / 1000, 0.1)));
+    const vel = riquadro.dataset.velocita === undefined ? 1 : Number(riquadro.dataset.velocita);
+    fn(Math.max(0, Math.min((ora - prima) / 1000, 0.1)) * vel);
     prima = ora;
     requestAnimationFrame(passo);
   }

@@ -1,0 +1,66 @@
+{
+ "it": [
+  {
+   "d": "Che cosa decide se un metallo emette elettroni quando è illuminato?",
+   "r": [
+    "L'intensità della luce",
+    "La frequenza (il colore) della luce",
+    "La durata dell'illuminazione"
+   ],
+   "ok": 1,
+   "perche": "Ogni fotone deve avere da solo un'energia hν maggiore del lavoro di estrazione."
+  },
+  {
+   "d": "Sopra la soglia, che cosa cambia se si aumenta l'intensità della luce?",
+   "r": [
+    "L'energia degli elettroni",
+    "Il numero di elettroni emessi",
+    "Nulla"
+   ],
+   "ok": 1,
+   "perche": "Più fotoni al secondo, più elettroni al secondo; l'energia di ciascuno resta uguale."
+  },
+  {
+   "d": "Un fotone di luce rossa ha energia 1,8 eV; il metallo ha φ = 2,3 eV. Che cosa succede?",
+   "r": [
+    "Esce un elettrone lento",
+    "Non esce nessun elettrone",
+    "Escono due elettroni"
+   ],
+   "ok": 1,
+   "perche": "1,8 eV < 2,3 eV: il fotone non basta, e i fotoni non sommano la loro energia."
+  }
+ ],
+ "en": [
+  {
+   "d": "What decides whether a metal emits electrons when illuminated?",
+   "r": [
+    "The brightness of the light",
+    "The frequency (colour) of the light",
+    "How long it is illuminated"
+   ],
+   "ok": 1,
+   "perche": "Each photon on its own must have energy hν above the work function."
+  },
+  {
+   "d": "Above the threshold, what changes if the light gets brighter?",
+   "r": [
+    "The electrons' energy",
+    "The number of electrons emitted",
+    "Nothing"
+   ],
+   "ok": 1,
+   "perche": "More photons per second, more electrons per second; each one's energy stays the same."
+  },
+  {
+   "d": "A red-light photon has 1.8 eV; the metal has φ = 2.3 eV. What happens?",
+   "r": [
+    "A slow electron comes out",
+    "No electron comes out",
+    "Two electrons come out"
+   ],
+   "ok": 1,
+   "perche": "1.8 eV < 2.3 eV: the photon is not enough, and photons do not pool their energy."
+  }
+ ]
+}

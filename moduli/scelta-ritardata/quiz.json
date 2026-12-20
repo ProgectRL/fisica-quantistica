@@ -1,0 +1,66 @@
+{
+ "it": [
+  {
+   "d": "Nell'interferometro con BS2 inserito e sfasamento 0, dove arrivano i fotoni?",
+   "r": [
+    "Sempre in D1",
+    "Metà in D1 e metà in D2",
+    "Sempre in D2"
+   ],
+   "ok": 0,
+   "perche": "I due bracci interferiscono in modo costruttivo verso D1."
+  },
+  {
+   "d": "Senza BS2, che cosa dice il clic di un rivelatore?",
+   "r": [
+    "Niente",
+    "Quale braccio ha preso il fotone",
+    "Lo sfasamento"
+   ],
+   "ok": 1,
+   "perche": "Ogni braccio porta a un solo rivelatore: comportamento da particella."
+  },
+  {
+   "d": "Se si decide di inserire BS2 quando il fotone ha già superato BS1, che cosa si osserva?",
+   "r": [
+    "Il fotone si comporta comunque da particella",
+    "Interferenza, come se BS2 ci fosse sempre stato",
+    "Il fotone si ferma"
+   ],
+   "ok": 1,
+   "perche": "Il risultato è sempre coerente con la scelta, anche se arriva dopo. Nessun messaggio va nel passato."
+  }
+ ],
+ "en": [
+  {
+   "d": "In the interferometer with BS2 in and zero phase shift, where do the photons go?",
+   "r": [
+    "Always to D1",
+    "Half to D1 and half to D2",
+    "Always to D2"
+   ],
+   "ok": 0,
+   "perche": "The two arms interfere constructively towards D1."
+  },
+  {
+   "d": "Without BS2, what does a detector click tell you?",
+   "r": [
+    "Nothing",
+    "Which arm the photon took",
+    "The phase shift"
+   ],
+   "ok": 1,
+   "perche": "Each arm leads to one detector only: particle behaviour."
+  },
+  {
+   "d": "If BS2 is put in after the photon has passed BS1, what do you see?",
+   "r": [
+    "The photon still acts as a particle",
+    "Interference, as if BS2 had always been there",
+    "The photon stops"
+   ],
+   "ok": 1,
+   "perche": "The result always matches the choice, even when it comes later. No message goes into the past."
+  }
+ ]
+}

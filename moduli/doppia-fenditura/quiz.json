@@ -1,0 +1,66 @@
+{
+ "it": [
+  {
+   "d": "Che cosa compare sullo schermo se si sparano elettroni uno alla volta, senza rivelatore?",
+   "r": [
+    "Due strisce, una dietro ogni fenditura",
+    "Frange d'interferenza, che si formano punto dopo punto",
+    "Una macchia uniforme"
+   ],
+   "ok": 1,
+   "perche": "Ogni elettrone arriva in un punto solo, ma la distribuzione di tanti arrivi mostra le frange: ognuno interferisce con sé stesso."
+  },
+  {
+   "d": "Che cosa succede alle frange se si accende un rivelatore che dice da quale fenditura passa l'elettrone?",
+   "r": [
+    "Diventano più nitide",
+    "Non cambiano",
+    "Spariscono"
+   ],
+   "ok": 2,
+   "perche": "Sapere il percorso rende distinguibili le due possibilità, che quindi non interferiscono più."
+  },
+  {
+   "d": "Con i proiettili, invece che con gli elettroni, che figura si ottiene?",
+   "r": [
+    "Due mucchi che si sommano, senza frange",
+    "Frange come con la luce",
+    "Nessun colpo sullo schermo"
+   ],
+   "ok": 0,
+   "perche": "Un proiettile passa da una sola fenditura: le probabilità si sommano semplicemente."
+  }
+ ],
+ "en": [
+  {
+   "d": "What appears on the screen when electrons are fired one at a time, with no detector?",
+   "r": [
+    "Two stripes, one behind each slit",
+    "Interference fringes, building up dot by dot",
+    "A uniform smudge"
+   ],
+   "ok": 1,
+   "perche": "Each electron lands at a single point, but the pattern of many arrivals shows fringes: each one interferes with itself."
+  },
+  {
+   "d": "What happens to the fringes if a detector tells which slit the electron goes through?",
+   "r": [
+    "They get sharper",
+    "Nothing changes",
+    "They vanish"
+   ],
+   "ok": 2,
+   "perche": "Knowing the path makes the two possibilities distinguishable, so they no longer interfere."
+  },
+  {
+   "d": "With bullets instead of electrons, what pattern do you get?",
+   "r": [
+    "Two piles that simply add up, no fringes",
+    "Fringes, as with light",
+    "No hits on the screen"
+   ],
+   "ok": 0,
+   "perche": "A bullet goes through one slit only: the probabilities just add."
+  }
+ ]
+}

@@ -28,6 +28,8 @@ Spin along Z and spin along X are **incompatible** quantities, like position and
 
 Pick an experiment from the menu and send atoms. Then try **free** mode: with an angle $\theta$ between two magnets, the fraction that goes "up" is $\cos^2(\theta/2)$. At 90° it is half, at 180° it is zero.
 
+:::approfondito
+
 ## Key formulas
 
 Force on a magnetic moment $\mu_z$ in a non-uniform field:
@@ -45,6 +47,8 @@ $$|{+x}\rangle = \frac{1}{\sqrt 2}\left(|{+z}\rangle + |{-z}\rangle\right)$$
 Probability of going "up" in a magnet rotated by $\theta$ relative to the previous one:
 
 $$P(+) = \cos^2\frac{\theta}{2}$$
+
+:::
 
 ## A bit of history
 
