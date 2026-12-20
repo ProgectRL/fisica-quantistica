@@ -157,6 +157,88 @@
         "entanglement",
         "stern-gerlach"
       ]
+    },
+    {
+      "id": "spettri-bohr",
+      "tipo": "esperimento",
+      "livello": "base",
+      "icona": "🌈",
+      "simulazione": true,
+      "copertina": "copertina.svg",
+      "titolo": {
+        "it": "Spettri atomici e modello di Bohr",
+        "en": "Atomic spectra and the Bohr model"
+      },
+      "sommario": {
+        "it": "Ogni elemento emette solo certi colori: l'elettrone salta tra livelli di energia precisi.",
+        "en": "Each element emits only certain colours: the electron jumps between precise energy levels."
+      },
+      "collegati": [
+        "effetto-fotoelettrico",
+        "esclusione-pauli"
+      ]
+    },
+    {
+      "id": "gomma-quantistica",
+      "tipo": "esperimento",
+      "livello": "avanzato",
+      "icona": "🧽",
+      "simulazione": true,
+      "copertina": "copertina.svg",
+      "titolo": {
+        "it": "Gomma quantistica",
+        "en": "Quantum eraser"
+      },
+      "sommario": {
+        "it": "Cancellando l'informazione sul percorso le frange d'interferenza ricompaiono.",
+        "en": "Erase the which-path information and the interference fringes come back."
+      },
+      "collegati": [
+        "doppia-fenditura",
+        "scelta-ritardata",
+        "entanglement"
+      ]
+    },
+    {
+      "id": "scelta-ritardata",
+      "tipo": "esperimento",
+      "livello": "avanzato",
+      "icona": "⏳",
+      "simulazione": true,
+      "copertina": "copertina.svg",
+      "titolo": {
+        "it": "Esperimento a scelta ritardata",
+        "en": "Delayed-choice experiment"
+      },
+      "sommario": {
+        "it": "Onda o particella? Si può decidere quando il fotone è già in viaggio, e il risultato segue la scelta.",
+        "en": "Wave or particle? You can decide while the photon is already travelling, and the result follows the choice."
+      },
+      "collegati": [
+        "gomma-quantistica",
+        "doppia-fenditura"
+      ]
+    },
+    {
+      "id": "qubit",
+      "tipo": "teoria",
+      "livello": "intermedio",
+      "icona": "💻",
+      "simulazione": true,
+      "copertina": "copertina.svg",
+      "titolo": {
+        "it": "Qubit e computer quantistici",
+        "en": "Qubits and quantum computers"
+      },
+      "sommario": {
+        "it": "Il bit quantistico vive in sovrapposizione: porte logiche, misura e sfera di Bloch.",
+        "en": "The quantum bit lives in superposition: logic gates, measurement and the Bloch sphere."
+      },
+      "collegati": [
+        "gatto-schrodinger",
+        "entanglement",
+        "stern-gerlach"
+      ]
     }
   ]
 }
