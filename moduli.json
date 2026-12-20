@@ -6,6 +6,7 @@
       "livello": "base",
       "icona": "🌊",
       "simulazione": true,
+      "copertina": "copertina.svg",
       "titolo": { "it": "Doppia fenditura", "en": "Double slit" },
       "sommario": {
         "it": "Elettroni sparati uno alla volta formano frange d'interferenza, come un'onda. Finché non guardi da dove passano.",
@@ -19,6 +20,7 @@
       "livello": "intermedio",
       "icona": "🧲",
       "simulazione": true,
+      "copertina": "copertina.svg",
       "titolo": { "it": "Esperimento di Stern-Gerlach", "en": "Stern–Gerlach experiment" },
       "sommario": {
         "it": "Un fascio di atomi d'argento si divide in due soli punti: lo spin è quantizzato.",
@@ -32,6 +34,7 @@
       "livello": "avanzato",
       "icona": "🔗",
       "simulazione": true,
+      "copertina": "copertina.svg",
       "titolo": { "it": "Entanglement e disuguaglianze di Bell", "en": "Entanglement and Bell inequalities" },
       "sommario": {
         "it": "Due particelle lontane restano correlate più di quanto permetta qualsiasi teoria classica locale.",
@@ -45,6 +48,7 @@
       "livello": "base",
       "icona": "🎯",
       "simulazione": true,
+      "copertina": "copertina.svg",
       "titolo": { "it": "Principio di indeterminazione", "en": "Uncertainty principle" },
       "sommario": {
         "it": "Più stringi la posizione, più si allarga la quantità di moto: è la natura ondulatoria della materia.",
@@ -58,6 +62,7 @@
       "livello": "intermedio",
       "icona": "🚫",
       "simulazione": true,
+      "copertina": "copertina.svg",
       "titolo": { "it": "Principio di esclusione di Pauli", "en": "Pauli exclusion principle" },
       "sommario": {
         "it": "Due elettroni non possono stare nello stesso stato quantico: per questo esiste la tavola periodica.",
