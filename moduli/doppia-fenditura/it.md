@@ -33,6 +33,8 @@ Prova a:
 - cambiare la **lunghezza d'onda**: onde più corte (blu) danno frange più fitte;
 - accendere il **rivelatore**: le frange spariscono e rimane solo la "campana" di una singola fessura.
 
+:::approfondito
+
 ## Formule essenziali
 
 Lunghezza d'onda di de Broglie di una particella con quantità di moto $p$:
@@ -48,6 +50,8 @@ L'ultimo termine è l'interferenza. Con il rivelatore acceso sparisce e resta $P
 Posizione delle frange chiare (distanza fessure $d$, schermo a distanza $L$):
 
 $$x_n \approx n\,\frac{\lambda L}{d}, \qquad n = 0, \pm 1, \pm 2, \dots$$
+
+:::
 
 ## Un po' di storia
 

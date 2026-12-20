@@ -1,0 +1,66 @@
+{
+ "it": [
+  {
+   "d": "Perché un gas caldo emette solo certi colori?",
+   "r": [
+    "Perché gli elettroni possono stare solo su livelli di energia precisi",
+    "Perché il vetro filtra gli altri colori",
+    "Perché il gas è troppo freddo"
+   ],
+   "ok": 0,
+   "perche": "Ogni salto tra due livelli emette un fotone di energia precisa."
+  },
+  {
+   "d": "L'elettrone dell'idrogeno salta da n = 3 a n = 2. Che cosa succede?",
+   "r": [
+    "Assorbe un fotone",
+    "Emette un fotone rosso",
+    "Emette un elettrone"
+   ],
+   "ok": 1,
+   "perche": "È la prima riga di Balmer, a 656 nm."
+  },
+  {
+   "d": "I salti che finiscono su n = 1 (serie di Lyman) emettono luce…",
+   "r": [
+    "visibile",
+    "infrarossa",
+    "ultravioletta"
+   ],
+   "ok": 2,
+   "perche": "Sono i salti con più energia, oltre il viola."
+  }
+ ],
+ "en": [
+  {
+   "d": "Why does a hot gas emit only certain colours?",
+   "r": [
+    "Because electrons can only sit on precise energy levels",
+    "Because the glass filters the other colours",
+    "Because the gas is too cold"
+   ],
+   "ok": 0,
+   "perche": "Each jump between two levels emits a photon of precise energy."
+  },
+  {
+   "d": "Hydrogen's electron jumps from n = 3 to n = 2. What happens?",
+   "r": [
+    "It absorbs a photon",
+    "It emits a red photon",
+    "It emits an electron"
+   ],
+   "ok": 1,
+   "perche": "This is the first Balmer line, at 656 nm."
+  },
+  {
+   "d": "Jumps ending on n = 1 (Lyman series) emit light that is…",
+   "r": [
+    "visible",
+    "infrared",
+    "ultraviolet"
+   ],
+   "ok": 2,
+   "perche": "They are the most energetic jumps, beyond violet."
+  }
+ ]
+}

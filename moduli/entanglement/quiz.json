@@ -1,0 +1,66 @@
+{
+ "it": [
+  {
+   "d": "Due elettroni in stato di singoletto vengono misurati lungo la stessa direzione. Che cosa si trova?",
+   "r": [
+    "Sempre lo stesso risultato",
+    "Sempre risultati opposti",
+    "Risultati indipendenti"
+   ],
+   "ok": 1,
+   "perche": "Lo spin totale è zero: se uno è «su», l'altro è «giù»."
+  },
+  {
+   "d": "Che cosa ha dimostrato John Bell?",
+   "r": [
+    "Che l'entanglement permette di comunicare più veloci della luce",
+    "Che nessuna teoria con istruzioni nascoste locali riproduce tutte le correlazioni quantistiche",
+    "Che la meccanica quantistica è sbagliata"
+   ],
+   "ok": 1,
+   "perche": "Le correlazioni quantistiche superano il limite di qualsiasi teoria locale a variabili nascoste."
+  },
+  {
+   "d": "Si può usare l'entanglement per mandare un messaggio istantaneo?",
+   "r": [
+    "Sì, cambiando la misura da una parte",
+    "No: ogni risultato, preso da solo, è casuale",
+    "Sì, ma solo a breve distanza"
+   ],
+   "ok": 1,
+   "perche": "Le correlazioni si vedono solo confrontando i dati con un canale normale."
+  }
+ ],
+ "en": [
+  {
+   "d": "Two electrons in the singlet state are measured along the same direction. What do you find?",
+   "r": [
+    "Always the same result",
+    "Always opposite results",
+    "Independent results"
+   ],
+   "ok": 1,
+   "perche": "The total spin is zero: if one is «up», the other is «down»."
+  },
+  {
+   "d": "What did John Bell prove?",
+   "r": [
+    "That entanglement allows faster-than-light communication",
+    "That no local hidden-instruction theory reproduces all quantum correlations",
+    "That quantum mechanics is wrong"
+   ],
+   "ok": 1,
+   "perche": "Quantum correlations exceed the limit of any local hidden-variable theory."
+  },
+  {
+   "d": "Can entanglement be used to send an instant message?",
+   "r": [
+    "Yes, by changing the measurement on one side",
+    "No: each result, taken alone, is random",
+    "Yes, but only over short distances"
+   ],
+   "ok": 1,
+   "perche": "The correlations only show up when the data are compared over an ordinary channel."
+  }
+ ]
+}

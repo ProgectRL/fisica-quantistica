@@ -35,6 +35,8 @@ Prova a:
 - tenere BS2 **sempre tolto**: 50% e 50%, qualunque sia lo sfasamento;
 - passare alla **scelta ritardata**: la decisione arriva a metà del viaggio, eppure i fotoni "con BS2" mostrano interferenza e quelli "senza BS2" no.
 
+:::approfondito
+
 ## Formule essenziali
 
 Con BS2 le probabilità di arrivo ai due rivelatori dipendono dallo sfasamento $\varphi$:
@@ -48,6 +50,8 @@ $$P(D_1) = P(D_2) = \frac12$$
 Visibilità delle frange $V$ e conoscenza del percorso $D$ (Englert, 1996): più si sa sul percorso, meno si vede l'interferenza.
 
 $$V^2 + D^2 \le 1$$
+
+:::
 
 ## Un po' di storia
 

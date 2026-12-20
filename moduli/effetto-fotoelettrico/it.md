@@ -45,6 +45,8 @@ Prova a:
 - sopra la soglia, cambiare l'intensità: cambia il numero di elettroni, non la loro velocità;
 - cambiare metallo: la retta nel grafico si sposta, ma la sua pendenza resta la stessa, ed è la costante di Planck.
 
+:::approfondito
+
 ## Formule essenziali
 
 Energia di un fotone di frequenza $\nu$ o lunghezza d'onda $\lambda$:
@@ -58,6 +60,8 @@ $$K_{\max} = h\nu - \phi$$
 Frequenza di soglia e potenziale d'arresto $V_0$ (la tensione che ferma anche gli elettroni più veloci):
 
 $$\nu_0 = \frac{\phi}{h}, \qquad e\,V_0 = K_{\max}$$
+
+:::
 
 ## Un po' di storia
 

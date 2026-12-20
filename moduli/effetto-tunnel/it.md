@@ -35,6 +35,8 @@ Prova a:
 
 Nella simulazione si usano unità in cui $\hbar^2/2m = 1$.
 
+:::approfondito
+
 ## Formule essenziali
 
 Dentro la barriera ($E < V_0$) l'onda si smorza con costante
@@ -48,6 +50,8 @@ $$T = \left[\,1 + \frac{V_0^2 \sinh^2(\kappa a)}{4E\,(V_0 - E)}\right]^{-1}$$
 e per barriere spesse ($\kappa a \gg 1$) vale circa
 
 $$T \approx 16\,\frac{E}{V_0}\left(1 - \frac{E}{V_0}\right) e^{-2\kappa a}$$
+
+:::
 
 ## Un po' di storia
 

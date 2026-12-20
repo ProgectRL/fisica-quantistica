@@ -35,6 +35,8 @@ The chart shows the correlation $E$ (from −1 = always opposite to +1 = always 
 
 Try measuring 10,000 pairs with the **optimal angles** (0°, 90°, 45°, 135°): the classical model stops at $|S| \approx 2$, quantum mechanics reaches about 2.83. Then move the angles and try to make the classical model violate the inequality: you won't manage.
 
+:::approfondito
+
 ## Key formulas
 
 Singlet state:
@@ -50,6 +52,8 @@ CHSH parameter:
 $$S = E(a,b) - E(a,b') + E(a',b) + E(a',b')$$
 
 Local hidden variables: $|S|\le 2$. Quantum mechanics: $|S| \le 2\sqrt 2$ (Tsirelson's bound).
+
+:::
 
 ## A bit of history
 

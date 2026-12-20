@@ -43,6 +43,8 @@ Try to:
 
 Every time you open the box you find **a single** outcome. The superposition only shows up in the probabilities.
 
+:::approfondito
+
 ## Key formulas
 
 Probability that the atom has decayed after a time $t$, with half-life $T_{1/2}$:
@@ -52,6 +54,8 @@ $$P(t) = 1 - 2^{-t/T_{1/2}}$$
 State of the atom (and, according to the paradox, of the cat) before measurement:
 
 $$|\psi(t)\rangle = \sqrt{1 - P(t)}\;|\text{alive}\rangle + \sqrt{P(t)}\;|\text{dead}\rangle$$
+
+:::
 
 ## A bit of history
 

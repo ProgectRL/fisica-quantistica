@@ -218,3 +218,81 @@ main th, main td { border: 1px solid var(--line); padding: 6px 10px; }
 @media (min-width: 821px) { .velo { display: none; } }
 @keyframes entra { from { transform: translateX(-30px); opacity: 0; } to { transform: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* --- Percorso, livelli di lettura, glossario, quiz, linea del tempo --- */
+.sub { color: var(--muted); max-width: 62ch; margin-top: 0; }
+.spunta { font-size: .8em; }
+.barra-modulo { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; justify-content: space-between; margin: 0 0 12px; }
+.prima { margin: 0; font-size: .92rem; color: var(--muted); }
+.livello { display: inline-flex; border: 1px solid var(--line); border-radius: 99px; overflow: hidden; background: var(--card); }
+.livello button { background: none; border: 0; color: var(--muted); padding: 7px 14px; cursor: pointer; font-size: .88rem; min-height: 38px; }
+.livello button.on { background: var(--accent); color: var(--on-accent); font-weight: 600; }
+.nota-semplice { font-size: .88rem; color: var(--muted); border: 1px dashed var(--line); border-radius: 10px; padding: 8px 12px; }
+main.semplice .approfondito { display: none; }
+
+.termine {
+  font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: help;
+  border-bottom: 2px dotted var(--accent); text-decoration: none;
+}
+.termine:hover { color: var(--accent); }
+.fumetto {
+  display: block; margin: 8px 0; padding: 12px 14px; border-radius: 12px; font-size: .92rem; line-height: 1.5;
+  background: var(--card2); border: 1px solid var(--accent); box-shadow: var(--glow); animation: appare .15s ease-out;
+}
+.fumetto strong { color: var(--accent); }
+.fumetto a { white-space: nowrap; }
+@keyframes appare { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+
+.cerca-grande { width: 100%; max-width: 420px; padding: 11px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--text); font-size: 1rem; margin: 6px 0 18px; }
+.glossario { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.voce { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+.voce.evid { border-color: var(--accent); box-shadow: var(--glow); }
+.voce h3 { margin: 0 0 6px; color: var(--accent); font-size: 1.05rem; }
+.voce p { margin: 0; font-size: .93rem; }
+.voce .mods { margin-top: 8px; font-size: .85rem; }
+
+.avanzamento { display: flex; align-items: center; gap: 12px; margin: 10px 0 6px; color: var(--muted); }
+.avanzamento .barra { flex: 1; max-width: 360px; height: 10px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.avanzamento .barra span { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--ok)); box-shadow: 0 0 12px var(--accent); }
+.evviva { font-size: 1.1rem; color: var(--ok); }
+.tappe { list-style: none; padding: 0; margin: 12px 0 0; position: relative; }
+.tappe::before { content: ""; position: absolute; left: 21px; top: 10px; bottom: 10px; width: 2px; background: var(--line); }
+.tappa a { display: flex; gap: 14px; align-items: flex-start; padding: 10px 0; text-decoration: none; color: var(--text); position: relative; }
+.tappa .num {
+  flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-weight: 700;
+  background: var(--card); border: 2px solid var(--line); color: var(--muted); z-index: 1;
+}
+.tappa.fatto .num { background: var(--ok); border-color: var(--ok); color: var(--on-accent); }
+.tappa.ora .num { border-color: var(--accent); color: var(--accent); box-shadow: var(--glow); }
+.tappa .info { display: flex; flex-direction: column; gap: 2px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; flex: 1; transition: border-color .15s, box-shadow .15s; }
+.tappa a:hover .info { border-color: var(--accent); box-shadow: var(--glow); }
+.tappa .s { color: var(--muted); font-size: .9rem; }
+.tappa .badges { margin: 6px 0 0; }
+
+.quiz { margin-top: 2.5em; }
+.domanda { border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); margin: 0 0 14px; padding: 12px 16px 14px; }
+.domanda legend { font-weight: 600; float: left; width: 100%; padding: 0; margin-bottom: 6px; }
+.domanda legend + * { clear: both; }
+.risposta { display: flex; gap: 10px; align-items: flex-start; padding: 9px 10px; border-radius: 10px; cursor: pointer; border: 1px solid transparent; margin-top: 4px; }
+.risposta:hover { background: var(--card2); }
+.risposta input { accent-color: var(--accent); width: 18px; height: 18px; margin-top: 3px; flex: none; }
+.risposta.corretta { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, transparent); }
+.domanda.sbagliata { border-color: color-mix(in srgb, var(--bad) 60%, transparent); }
+.domanda.giusta { border-color: color-mix(in srgb, var(--ok) 60%, transparent); }
+.perche { margin: 8px 0 0; font-size: .9rem; color: var(--muted); }
+.quiz-azioni { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.esito { color: var(--muted); }
+.prossimo { margin-top: 2em; }
+
+.linea { list-style: none; padding: 0 0 0 26px; margin: 18px 0; position: relative; }
+.linea::before { content: ""; position: absolute; left: 8px; top: 4px; bottom: 4px; width: 3px; border-radius: 3px; background: linear-gradient(var(--accent), var(--accent3)); box-shadow: 0 0 12px var(--accent); }
+.evento { position: relative; margin-bottom: 10px; animation: entraSu .35s ease-out both; animation-delay: calc(var(--i) * 25ms); }
+.evento::before { content: ""; position: absolute; left: -24px; top: 16px; width: 13px; height: 13px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); }
+.evento.aperto::before { background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+.evento-testa { width: 100%; text-align: left; display: flex; gap: 14px; align-items: baseline; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; color: var(--text); cursor: pointer; }
+.evento-testa:hover, .evento.aperto .evento-testa { border-color: var(--accent); }
+.evento .anno { font-weight: 800; color: var(--accent2); font-variant-numeric: tabular-nums; min-width: 3.2em; }
+.evento-corpo { padding: 8px 14px 4px; }
+.evento-corpo p { margin: 0 0 6px; }
+@keyframes entraSu { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (max-width: 820px) { .tabbar a, .tabbar button { font-size: .62rem; } }

@@ -34,6 +34,8 @@ Prova le tre configurazioni nell'ordine:
 2. marcatori H e V: le frange spariscono;
 3. marcatori più gomma: con l'angolo a 45° le frange tornano; a −45° diventano "anti-frange"; a 0° o 90° la gomma lascia passare un solo tipo di fotone, cioè **legge** l'etichetta invece di cancellarla, e le frange non ci sono.
 
+:::approfondito
+
 ## Formule essenziali
 
 Ampiezze dalle due fenditure $\psi_1(x)$ e $\psi_2(x)$, con polarizzazioni $|H\rangle$ e $|V\rangle$:
@@ -49,6 +51,8 @@ Con un polarizzatore all'angolo $\theta$:
 $$I_\theta(x) = \left|\cos\theta\,\psi_1(x) + \sin\theta\,\psi_2(x)\right|^2$$
 
 che a $\theta = \pm 45°$ dà frange e anti-frange: $I_{\pm} = \tfrac12\,|\psi_1 \pm \psi_2|^2$.
+
+:::
 
 ## Un po' di storia
 

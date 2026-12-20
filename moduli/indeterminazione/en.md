@@ -31,6 +31,8 @@ Try to:
 
 The simulation uses units where $\hbar = 1$ and the mass is 1.
 
+:::approfondito
+
 ## Key formulas
 
 Uncertainty relation (Kennard, 1927):
@@ -48,6 +50,8 @@ $$\sigma_x(t) = \sigma_x(0)\sqrt{1 + \left(\frac{\hbar\, t}{2m\,\sigma_x(0)^2}\r
 General form for two observables $A$ and $B$ (Robertson, 1929):
 
 $$\sigma_A\,\sigma_B \ge \frac{1}{2}\left|\langle [A,B] \rangle\right|, \qquad [x,p] = i\hbar$$
+
+:::
 
 ## A bit of history
 

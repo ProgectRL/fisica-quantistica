@@ -1,0 +1,66 @@
+{
+ "it": [
+  {
+   "d": "Che cosa si ottiene misurando un qubit nello stato (|0⟩ + |1⟩)/√2?",
+   "r": [
+    "Sempre 0,5",
+    "0 oppure 1, con il 50% di probabilità ciascuno",
+    "Sempre 1"
+   ],
+   "ok": 1,
+   "perche": "La misura dà sempre 0 o 1; le ampiezze decidono le probabilità."
+  },
+  {
+   "d": "Che cosa succede applicando due volte la porta H a |0⟩?",
+   "r": [
+    "Si torna a |0⟩",
+    "Si arriva a |1⟩",
+    "Si ottiene una sovrapposizione al 50%"
+   ],
+   "ok": 0,
+   "perche": "Le due strade interferiscono: l'ampiezza di |1⟩ si cancella."
+  },
+  {
+   "d": "Qual è il nemico principale dei computer quantistici?",
+   "r": [
+    "La decoerenza",
+    "La gravità",
+    "La luce visibile"
+   ],
+   "ok": 0,
+   "perche": "Ogni interazione con l'ambiente distrugge le sovrapposizioni; per questo serve la correzione degli errori."
+  }
+ ],
+ "en": [
+  {
+   "d": "What do you get measuring a qubit in the state (|0⟩ + |1⟩)/√2?",
+   "r": [
+    "Always 0.5",
+    "0 or 1, 50% each",
+    "Always 1"
+   ],
+   "ok": 1,
+   "perche": "Measurement always gives 0 or 1; the amplitudes set the probabilities."
+  },
+  {
+   "d": "What happens applying the H gate twice to |0⟩?",
+   "r": [
+    "You are back at |0⟩",
+    "You reach |1⟩",
+    "You get a 50% superposition"
+   ],
+   "ok": 0,
+   "perche": "The two routes interfere: the amplitude of |1⟩ cancels."
+  },
+  {
+   "d": "What is the main enemy of quantum computers?",
+   "r": [
+    "Decoherence",
+    "Gravity",
+    "Visible light"
+   ],
+   "ok": 0,
+   "perche": "Every interaction with the environment destroys superpositions; hence error correction."
+  }
+ ]
+}

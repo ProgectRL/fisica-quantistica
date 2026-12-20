@@ -1,0 +1,66 @@
+{
+ "it": [
+  {
+   "d": "Che cosa voleva mostrare Schrödinger con il suo gatto?",
+   "r": [
+    "Che i gatti sono quantistici",
+    "Quanto fosse strano applicare la sovrapposizione agli oggetti di tutti i giorni",
+    "Come si misura la radioattività"
+   ],
+   "ok": 1,
+   "perche": "Era una critica: un gatto vivo e morto insieme sembra assurdo."
+  },
+  {
+   "d": "Aprendo la scatola dopo un tempo di dimezzamento, che cosa si trova?",
+   "r": [
+    "Un gatto mezzo vivo e mezzo morto",
+    "Il gatto vivo oppure no, con probabilità 50% ciascuno",
+    "Sempre il gatto vivo"
+   ],
+   "ok": 1,
+   "perche": "Ogni misura dà un solo esito; la sovrapposizione si vede solo nelle probabilità."
+  },
+  {
+   "d": "Che cos'è la decoerenza?",
+   "r": [
+    "La perdita delle proprietà quantistiche causata dall'ambiente",
+    "Un tipo di veleno",
+    "Un errore di calcolo"
+   ],
+   "ok": 0,
+   "perche": "Le continue interazioni con l'ambiente distruggono in fretta le sovrapposizioni degli oggetti grandi."
+  }
+ ],
+ "en": [
+  {
+   "d": "What did Schrödinger want to show with his cat?",
+   "r": [
+    "That cats are quantum",
+    "How strange it is to apply superposition to everyday objects",
+    "How to measure radioactivity"
+   ],
+   "ok": 1,
+   "perche": "It was a criticism: a cat both alive and dead seems absurd."
+  },
+  {
+   "d": "Opening the box after one half-life, what do you find?",
+   "r": [
+    "A half-alive, half-dead cat",
+    "The cat alive or not, 50% each",
+    "Always a live cat"
+   ],
+   "ok": 1,
+   "perche": "Each measurement gives a single outcome; the superposition only shows in the probabilities."
+  },
+  {
+   "d": "What is decoherence?",
+   "r": [
+    "The loss of quantum properties caused by the environment",
+    "A kind of poison",
+    "A calculation error"
+   ],
+   "ok": 0,
+   "perche": "Constant interactions with the environment quickly destroy the superpositions of large objects."
+  }
+ ]
+}

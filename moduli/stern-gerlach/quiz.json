@@ -1,0 +1,66 @@
+{
+ "it": [
+  {
+   "d": "Che cosa si vede sullo schermo nell'esperimento di Stern-Gerlach?",
+   "r": [
+    "Una striscia continua",
+    "Due soli punti separati",
+    "Un solo punto al centro"
+   ],
+   "ok": 1,
+   "perche": "Lo spin lungo l'asse del magnete può valere solo «su» o «giù»."
+  },
+  {
+   "d": "Dopo aver tenuto solo gli atomi «su» lungo Z, che cosa dà una misura lungo X?",
+   "r": [
+    "100% su",
+    "100% giù",
+    "50% e 50%"
+   ],
+   "ok": 2,
+   "perche": "Conoscere lo spin lungo Z non dà nessuna informazione sullo spin lungo X."
+  },
+  {
+   "d": "Nella sequenza Z → X → Z (tenendo sempre il fascio «su»), che cosa dà l'ultima misura lungo Z?",
+   "r": [
+    "100% su, come all'inizio",
+    "50% e 50%",
+    "100% giù"
+   ],
+   "ok": 1,
+   "perche": "La misura lungo X ha cancellato l'informazione su Z: sono grandezze incompatibili."
+  }
+ ],
+ "en": [
+  {
+   "d": "What shows up on the screen in the Stern–Gerlach experiment?",
+   "r": [
+    "A continuous stripe",
+    "Just two separate spots",
+    "A single spot in the middle"
+   ],
+   "ok": 1,
+   "perche": "Spin along the magnet's axis can only be «up» or «down»."
+  },
+  {
+   "d": "After keeping only the «up» atoms along Z, what does a measurement along X give?",
+   "r": [
+    "100% up",
+    "100% down",
+    "50% and 50%"
+   ],
+   "ok": 2,
+   "perche": "Knowing the spin along Z gives no information about the spin along X."
+  },
+  {
+   "d": "In the sequence Z → X → Z (always keeping the «up» beam), what does the final Z measurement give?",
+   "r": [
+    "100% up, as at the start",
+    "50% and 50%",
+    "100% down"
+   ],
+   "ok": 1,
+   "perche": "The X measurement erased the information about Z: they are incompatible quantities."
+  }
+ ]
+}

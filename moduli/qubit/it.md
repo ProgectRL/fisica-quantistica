@@ -52,6 +52,8 @@ Prova a:
 - premere **H**, poi **Z**, poi **H**: arrivi a $|1\rangle$. La porta Z non ha cambiato le probabilità, ma la fase ha cambiato il risultato finale;
 - trascinare la sfera per guardarla da un altro punto di vista.
 
+:::approfondito
+
 ## Formule essenziali
 
 Stato di un qubit sulla sfera di Bloch, con angoli $\theta$ e $\varphi$:
@@ -65,6 +67,8 @@ $$P(0) = |\alpha|^2, \quad P(1) = |\beta|^2, \quad |\alpha|^2 + |\beta|^2 = 1$$
 Porte di Hadamard e NOT come matrici:
 
 $$H = \frac{1}{\sqrt2}\begin{pmatrix}1 & 1\\ 1 & -1\end{pmatrix}, \qquad X = \begin{pmatrix}0 & 1\\ 1 & 0\end{pmatrix}$$
+
+:::
 
 ## Un po' di storia
 

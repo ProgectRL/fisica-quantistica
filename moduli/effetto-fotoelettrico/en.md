@@ -45,6 +45,8 @@ Try to:
 - above the threshold, change the intensity: the number of electrons changes, not their speed;
 - change the metal: the line in the graph shifts, but its slope stays the same, and it is Planck's constant.
 
+:::approfondito
+
 ## Key formulas
 
 Energy of a photon of frequency $\nu$ or wavelength $\lambda$:
@@ -58,6 +60,8 @@ $$K_{\max} = h\nu - \phi$$
 Threshold frequency and stopping potential $V_0$ (the voltage that halts even the fastest electrons):
 
 $$\nu_0 = \frac{\phi}{h}, \qquad e\,V_0 = K_{\max}$$
+
+:::
 
 ## A bit of history
 

@@ -40,6 +40,8 @@ In una **nana bianca** gli elettroni sono così compressi che, non potendo occup
 
 Muovi il cursore da idrogeno (Z = 1) a kripton (Z = 36) e guarda come si riempiono gli orbitali. Osserva il cromo (24) e il rame (29), che fanno eccezione. Poi **disattiva il principio di Pauli** e guarda cosa succederebbe.
 
+:::approfondito
+
 ## Formule essenziali
 
 Numero massimo di elettroni in un guscio $n$:
@@ -51,6 +53,8 @@ Per due fermioni identici la funzione d'onda cambia segno se si scambiano le par
 $$\psi(x_1, x_2) = -\,\psi(x_2, x_1)$$
 
 Se i due fermioni fossero nello stesso stato $\phi$, si avrebbe $\psi = \phi(x_1)\phi(x_2) - \phi(x_2)\phi(x_1) = 0$: lo stato non esiste. Ecco il principio di esclusione.
+
+:::
 
 ## Un po' di storia
 

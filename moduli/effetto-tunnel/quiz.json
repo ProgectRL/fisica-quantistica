@@ -1,0 +1,66 @@
+{
+ "it": [
+  {
+   "d": "Che cosa succede alla funzione d'onda dentro una barriera più alta dell'energia della particella?",
+   "r": [
+    "Si annulla di colpo",
+    "Si smorza in modo esponenziale, senza diventare zero",
+    "Cresce"
+   ],
+   "ok": 1,
+   "perche": "Per questo, se la barriera è sottile, rimane un po' d'onda dall'altra parte."
+  },
+  {
+   "d": "Se si raddoppia lo spessore della barriera, la probabilità di attraversarla…",
+   "r": [
+    "si dimezza",
+    "diminuisce moltissimo, in modo esponenziale",
+    "raddoppia"
+   ],
+   "ok": 1,
+   "perche": "T dipende da e^(−2κa): crolla con lo spessore."
+  },
+  {
+   "d": "Quale di questi fenomeni dipende dall'effetto tunnel?",
+   "r": [
+    "La fusione nucleare nel Sole",
+    "L'arcobaleno",
+    "La caduta dei gravi"
+   ],
+   "ok": 0,
+   "perche": "I protoni superano la repulsione elettrica grazie al tunnel."
+  }
+ ],
+ "en": [
+  {
+   "d": "What happens to the wavefunction inside a barrier higher than the particle's energy?",
+   "r": [
+    "It drops to zero at once",
+    "It decays exponentially without reaching zero",
+    "It grows"
+   ],
+   "ok": 1,
+   "perche": "That is why, if the barrier is thin, some wave is left on the other side."
+  },
+  {
+   "d": "If the barrier thickness is doubled, the probability of crossing it…",
+   "r": [
+    "halves",
+    "drops enormously, exponentially",
+    "doubles"
+   ],
+   "ok": 1,
+   "perche": "T depends on e^(−2κa): it collapses with thickness."
+  },
+  {
+   "d": "Which of these depends on tunnelling?",
+   "r": [
+    "Nuclear fusion in the Sun",
+    "Rainbows",
+    "Falling objects"
+   ],
+   "ok": 0,
+   "perche": "Protons overcome their electric repulsion thanks to tunnelling."
+  }
+ ]
+}

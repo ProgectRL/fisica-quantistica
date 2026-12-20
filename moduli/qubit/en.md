@@ -52,6 +52,8 @@ Try to:
 - press **H**, then **Z**, then **H**: you end up at $|1\rangle$. The Z gate did not change the probabilities, but the phase changed the final result;
 - drag the sphere to look at it from another angle.
 
+:::approfondito
+
 ## Key formulas
 
 State of a qubit on the Bloch sphere, with angles $\theta$ and $\varphi$:
@@ -65,6 +67,8 @@ $$P(0) = |\alpha|^2, \quad P(1) = |\beta|^2, \quad |\alpha|^2 + |\beta|^2 = 1$$
 Hadamard and NOT gates as matrices:
 
 $$H = \frac{1}{\sqrt2}\begin{pmatrix}1 & 1\\ 1 & -1\end{pmatrix}, \qquad X = \begin{pmatrix}0 & 1\\ 1 & 0\end{pmatrix}$$
+
+:::
 
 ## A bit of history
 

@@ -46,6 +46,8 @@ Try to:
 - try jumps ending on $n = 1$: the lines are in the ultraviolet, invisible to the eye;
 - switch on the **hot gas**: many random jumps build up the full hydrogen spectrum.
 
+:::approfondito
+
 ## Key formulas
 
 Energy levels of the hydrogen atom:
@@ -59,6 +61,8 @@ $$h\nu = E_{n_i} - E_{n_f}, \qquad \frac{1}{\lambda} = R_H\left(\frac{1}{n_f^2} 
 with the Rydberg constant $R_H \approx 1.097 \times 10^{7}\ \text{m}^{-1}$.
 
 Radius of the Bohr orbits: $r_n = n^2 a_0$, with $a_0 \approx 0.053$ nm.
+
+:::
 
 ## A bit of history
 

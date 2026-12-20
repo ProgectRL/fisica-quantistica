@@ -33,6 +33,8 @@ Try to:
 - change the **wavelength**: shorter (blue) waves give denser fringes;
 - switch on the **detector**: the fringes vanish and only the single-slit "bell" remains.
 
+:::approfondito
+
 ## Key formulas
 
 de Broglie wavelength of a particle with momentum $p$:
@@ -48,6 +50,8 @@ The last term is the interference. With the detector on it disappears, leaving $
 Position of the bright fringes (slit separation $d$, screen at distance $L$):
 
 $$x_n \approx n\,\frac{\lambda L}{d}, \qquad n = 0, \pm 1, \pm 2, \dots$$
+
+:::
 
 ## A bit of history
 

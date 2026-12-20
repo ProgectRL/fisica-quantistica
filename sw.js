@@ -8,6 +8,8 @@ const BASE = [
   './',
   'index.html',
   'moduli.json',
+  'glossario.json',
+  'linea-tempo.json',
   'manifest.webmanifest',
   'assets/app.js',
   'assets/sim-utils.js',
@@ -53,6 +55,7 @@ self.addEventListener('install', (event) => {
         `moduli/${m.id}/it.md`, `moduli/${m.id}/en.md`,
         ...(m.simulazione ? [`moduli/${m.id}/sim.js`] : []),
         ...(m.copertina ? [`moduli/${m.id}/${m.copertina}`] : []),
+        ...(m.quiz ? [`moduli/${m.id}/quiz.json`] : []),
       ]);
       await Promise.all(file.map((f) => cache.add(f).catch(() => {})));
     } catch (e) { /* senza rete: i moduli verranno salvati alla prima visita */ }

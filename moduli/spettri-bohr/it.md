@@ -46,6 +46,8 @@ Prova a:
 - provare i salti che finiscono su $n = 1$: le righe sono nell'ultravioletto, invisibili all'occhio;
 - accendere il **gas caldo**: tanti salti a caso costruiscono lo spettro completo dell'idrogeno.
 
+:::approfondito
+
 ## Formule essenziali
 
 Livelli di energia dell'atomo di idrogeno:
@@ -59,6 +61,8 @@ $$h\nu = E_{n_i} - E_{n_f}, \qquad \frac{1}{\lambda} = R_H\left(\frac{1}{n_f^2} 
 con la costante di Rydberg $R_H \approx 1{,}097 \times 10^{7}\ \text{m}^{-1}$.
 
 Raggio delle orbite di Bohr: $r_n = n^2 a_0$, con $a_0 \approx 0{,}053$ nm.
+
+:::
 
 ## Un po' di storia
 

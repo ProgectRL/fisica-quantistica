@@ -1,0 +1,66 @@
+{
+ "it": [
+  {
+   "d": "Perché le frange spariscono quando si mettono i polarizzatori H e V sulle fenditure?",
+   "r": [
+    "Perché i polarizzatori spingono via i fotoni",
+    "Perché la polarizzazione rivela da quale fenditura è passato il fotone",
+    "Perché arriva meno luce"
+   ],
+   "ok": 1,
+   "perche": "Basta che l'informazione esista, anche se nessuno la legge."
+  },
+  {
+   "d": "Che cosa fa il polarizzatore a 45° davanti allo schermo?",
+   "r": [
+    "Cancella l'informazione sul percorso, e le frange tornano",
+    "Blocca tutti i fotoni",
+    "Raddoppia le frange"
+   ],
+   "ok": 0,
+   "perche": "I fotoni che passano hanno tutti la stessa polarizzazione: H e V non si distinguono più."
+  },
+  {
+   "d": "Se il polarizzatore della gomma è a 0°, che cosa si vede?",
+   "r": [
+    "Frange",
+    "Anti-frange",
+    "Nessuna frangia: lascia passare solo i fotoni H, cioè legge l'etichetta"
+   ],
+   "ok": 2,
+   "perche": "A 0° la gomma non cancella l'informazione, la seleziona."
+  }
+ ],
+ "en": [
+  {
+   "d": "Why do the fringes vanish when H and V polarisers are placed on the slits?",
+   "r": [
+    "Because the polarisers push the photons away",
+    "Because the polarisation reveals which slit the photon took",
+    "Because less light gets through"
+   ],
+   "ok": 1,
+   "perche": "It is enough for the information to exist, even if nobody reads it."
+  },
+  {
+   "d": "What does the 45° polariser in front of the screen do?",
+   "r": [
+    "It erases the path information, and the fringes come back",
+    "It blocks all photons",
+    "It doubles the fringes"
+   ],
+   "ok": 0,
+   "perche": "The photons that pass all have the same polarisation: H and V can no longer be told apart."
+  },
+  {
+   "d": "If the eraser polariser is at 0°, what do you see?",
+   "r": [
+    "Fringes",
+    "Anti-fringes",
+    "No fringes: it only lets H photons through, so it reads the label"
+   ],
+   "ok": 2,
+   "perche": "At 0° the eraser does not erase the information, it selects it."
+  }
+ ]
+}

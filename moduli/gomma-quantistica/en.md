@@ -34,6 +34,8 @@ Try the three setups in order:
 2. H and V markers: the fringes vanish;
 3. markers plus eraser: at 45° the fringes come back; at −45° they turn into "anti-fringes"; at 0° or 90° the eraser lets only one kind of photon through, so it **reads** the label instead of erasing it, and there are no fringes.
 
+:::approfondito
+
 ## Key formulas
 
 Amplitudes from the two slits $\psi_1(x)$ and $\psi_2(x)$, with polarisations $|H\rangle$ and $|V\rangle$:
@@ -49,6 +51,8 @@ With a polariser at angle $\theta$:
 $$I_\theta(x) = \left|\cos\theta\,\psi_1(x) + \sin\theta\,\psi_2(x)\right|^2$$
 
 which at $\theta = \pm 45°$ gives fringes and anti-fringes: $I_{\pm} = \tfrac12\,|\psi_1 \pm \psi_2|^2$.
+
+:::
 
 ## A bit of history
 

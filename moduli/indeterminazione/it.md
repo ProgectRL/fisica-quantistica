@@ -31,6 +31,8 @@ Prova a:
 
 Nella simulazione si usano unità in cui $\hbar = 1$ e la massa vale 1.
 
+:::approfondito
+
 ## Formule essenziali
 
 Relazione di indeterminazione (Kennard, 1927):
@@ -48,6 +50,8 @@ $$\sigma_x(t) = \sigma_x(0)\sqrt{1 + \left(\frac{\hbar\, t}{2m\,\sigma_x(0)^2}\r
 Forma generale per due osservabili $A$ e $B$ (Robertson, 1929):
 
 $$\sigma_A\,\sigma_B \ge \frac{1}{2}\left|\langle [A,B] \rangle\right|, \qquad [x,p] = i\hbar$$
+
+:::
 
 ## Un po' di storia
 

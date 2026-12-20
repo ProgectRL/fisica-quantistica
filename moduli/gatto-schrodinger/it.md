@@ -43,6 +43,8 @@ Prova a:
 
 Ogni volta che apri la scatola trovi **un solo** esito. La sovrapposizione si vede solo nelle probabilità.
 
+:::approfondito
+
 ## Formule essenziali
 
 Probabilità che l'atomo sia decaduto dopo un tempo $t$, con tempo di dimezzamento $T_{1/2}$:
@@ -52,6 +54,8 @@ $$P(t) = 1 - 2^{-t/T_{1/2}}$$
 Stato dell'atomo (e, secondo il paradosso, del gatto) prima della misura:
 
 $$|\psi(t)\rangle = \sqrt{1 - P(t)}\;|\text{vivo}\rangle + \sqrt{P(t)}\;|\text{morto}\rangle$$
+
+:::
 
 ## Un po' di storia
 

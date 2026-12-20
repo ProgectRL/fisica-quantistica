@@ -35,6 +35,8 @@ Try to:
 
 The simulation uses units where $\hbar^2/2m = 1$.
 
+:::approfondito
+
 ## Key formulas
 
 Inside the barrier ($E < V_0$) the wave decays with constant
@@ -48,6 +50,8 @@ $$T = \left[\,1 + \frac{V_0^2 \sinh^2(\kappa a)}{4E\,(V_0 - E)}\right]^{-1}$$
 and for thick barriers ($\kappa a \gg 1$) it is roughly
 
 $$T \approx 16\,\frac{E}{V_0}\left(1 - \frac{E}{V_0}\right) e^{-2\kappa a}$$
+
+:::
 
 ## A bit of history
 

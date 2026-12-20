@@ -35,6 +35,8 @@ Try to:
 - keep BS2 **always out**: 50% and 50%, whatever the phase;
 - switch to the **delayed choice**: the decision comes halfway through the journey, yet the "with BS2" photons show interference and the "without BS2" ones do not.
 
+:::approfondito
+
 ## Key formulas
 
 With BS2 the probabilities at the two detectors depend on the phase shift $\varphi$:
@@ -48,6 +50,8 @@ $$P(D_1) = P(D_2) = \frac12$$
 Fringe visibility $V$ and path knowledge $D$ (Englert, 1996): the more you know about the path, the less interference you see.
 
 $$V^2 + D^2 \le 1$$
+
+:::
 
 ## A bit of history
 

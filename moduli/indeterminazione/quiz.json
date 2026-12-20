@@ -1,0 +1,66 @@
+{
+ "it": [
+  {
+   "d": "Se un pacchetto d'onda è molto stretto in posizione, com'è la sua distribuzione di quantità di moto?",
+   "r": [
+    "Molto stretta anch'essa",
+    "Molto larga",
+    "Non c'è nessun legame"
+   ],
+   "ok": 1,
+   "perche": "Il prodotto delle due larghezze non può scendere sotto ħ/2."
+  },
+  {
+   "d": "Il principio di indeterminazione dipende dalla scarsa precisione degli strumenti?",
+   "r": [
+    "Sì, con strumenti migliori sparirebbe",
+    "No, è una proprietà delle onde: la particella non ha entrambe le grandezze definite",
+    "Solo per gli elettroni"
+   ],
+   "ok": 1,
+   "perche": "Anche senza misurare, una particella non possiede insieme posizione e quantità di moto precise."
+  },
+  {
+   "d": "Che cosa succede nel tempo a un pacchetto d'onda libero?",
+   "r": [
+    "Resta identico",
+    "Si allarga in posizione, mentre la quantità di moto non cambia",
+    "Si restringe"
+   ],
+   "ok": 1,
+   "perche": "Le parti veloci e quelle lente si separano."
+  }
+ ],
+ "en": [
+  {
+   "d": "If a wave packet is very narrow in position, what is its momentum distribution like?",
+   "r": [
+    "Very narrow too",
+    "Very wide",
+    "There is no link"
+   ],
+   "ok": 1,
+   "perche": "The product of the two widths cannot drop below ħ/2."
+  },
+  {
+   "d": "Is the uncertainty principle due to imprecise instruments?",
+   "r": [
+    "Yes, better instruments would remove it",
+    "No, it is a property of waves: the particle does not have both quantities defined",
+    "Only for electrons"
+   ],
+   "ok": 1,
+   "perche": "Even without measuring, a particle does not possess precise position and momentum together."
+  },
+  {
+   "d": "What happens over time to a free wave packet?",
+   "r": [
+    "It stays the same",
+    "It spreads in position while its momentum stays the same",
+    "It shrinks"
+   ],
+   "ok": 1,
+   "perche": "The fast and slow parts drift apart."
+  }
+ ]
+}
