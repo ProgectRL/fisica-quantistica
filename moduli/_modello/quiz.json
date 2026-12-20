@@ -1,0 +1,26 @@
+{
+ "it": [
+  {
+   "d": "Domanda?",
+   "r": [
+    "Risposta giusta",
+    "Risposta sbagliata",
+    "Altra risposta sbagliata"
+   ],
+   "ok": 0,
+   "perche": "Perché la prima è giusta."
+  }
+ ],
+ "en": [
+  {
+   "d": "Question?",
+   "r": [
+    "Right answer",
+    "Wrong answer",
+    "Another wrong answer"
+   ],
+   "ok": 0,
+   "perche": "Why the first one is right."
+  }
+ ]
+}

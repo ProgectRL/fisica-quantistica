@@ -39,6 +39,7 @@ const UI = {
     cercaTermine: 'Cerca un termine…', vediModulo: 'Vedi il modulo',
     lineaSub: 'Le tappe della fisica quantistica, da Planck a oggi. Tocca un evento per leggere di più.',
     fatto: 'Completato',
+    rallenta: '🐢 Rallenta', pausa: '⏸ Pausa', riprendi: '▶ Riprendi', schermoIntero: '⛶ Schermo intero',
   },
   en: {
     titolo: 'Quantum physics',
@@ -75,6 +76,7 @@ const UI = {
     cercaTermine: 'Search a term…', vediModulo: 'See the module',
     lineaSub: 'The milestones of quantum physics, from Planck to today. Tap an event to read more.',
     fatto: 'Completed',
+    rallenta: '🐢 Slow motion', pausa: '⏸ Pause', riprendi: '▶ Resume', schermoIntero: '⛶ Full screen',
   },
 };
 
@@ -326,14 +328,48 @@ async function showModulo(id) {
   if (m.simulazione) {
     let box = main.querySelector('#sim');
     if (!box) { box = document.createElement('div'); box.className = 'sim'; box.id = 'sim'; main.appendChild(box); }
+    barraSimulazione(box);
     try {
       const mod = await import(`../moduli/${id}/sim.js`);
-      if (token === ultimoCaricamento) mod.default(box, state.lang);
+      if (token === ultimoCaricamento) {
+        mod.default(box, state.lang);
+        // rallentatore e pausa servono solo alle simulazioni animate
+        if (!box.dataset.animata) box.querySelectorAll('.sim-barra .tempo').forEach((b) => b.remove());
+      }
     } catch (e) {
       console.error(e);
       box.textContent = tr().erroreSim;
     }
   }
+}
+
+// --- Barra comune a tutte le simulazioni: rallenta, pausa, schermo intero ---
+function barraSimulazione(box) {
+  const barra = document.createElement('div');
+  barra.className = 'sim-barra';
+  const stato = { lento: false, pausa: false };
+  const applica = () => {
+    box.dataset.velocita = stato.pausa ? 0 : stato.lento ? 0.25 : 1;
+    bLento.classList.toggle('on', stato.lento);
+    bPausa.classList.toggle('on', stato.pausa);
+    bPausa.textContent = stato.pausa ? tr().riprendi : tr().pausa;
+    box.classList.toggle('in-pausa', stato.pausa);
+  };
+  const crea = (testo, fn) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'mini'; b.textContent = testo;
+    b.addEventListener('click', fn);
+    barra.appendChild(b);
+    return b;
+  };
+  const bLento = crea(tr().rallenta, () => { stato.lento = !stato.lento; applica(); });
+  const bPausa = crea(tr().pausa, () => { stato.pausa = !stato.pausa; applica(); });
+  bLento.classList.add('tempo'); bPausa.classList.add('tempo');
+  if (box.requestFullscreen) {
+    crea(tr().schermoIntero, () => (document.fullscreenElement ? document.exitFullscreen() : box.requestFullscreen().catch(() => {})));
+  }
+  box.prepend(barra);
+  applica();
 }
 
 // --- Glossario: i termini nel testo si aprono con un tocco ---

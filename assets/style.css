@@ -296,3 +296,42 @@ main.semplice .approfondito { display: none; }
 .evento-corpo p { margin: 0 0 6px; }
 @keyframes entraSu { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @media (max-width: 820px) { .tabbar a, .tabbar button { font-size: .62rem; } }
+
+/* --- Simulazioni più comode da usare col dito --- */
+.sim-barra { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; margin: -4px 0 10px; }
+.sim .sim-barra button.mini {
+  background: var(--bg); color: var(--muted); border: 1px solid var(--line); border-radius: 99px;
+  padding: 4px 12px; min-height: 34px; font-size: .82rem; font-weight: 600;
+}
+.sim .sim-barra button.mini.on { color: var(--on-accent); background: var(--accent2); border-color: var(--accent2); }
+.sim.in-pausa .sim-canvas { filter: saturate(.5) brightness(.85); }
+.sim:fullscreen { overflow: auto; padding: 24px; background: var(--bg); }
+.sim:fullscreen .sim-canvas { max-width: 1200px; margin: 0 auto; }
+
+.sim-controls input[type=range] {
+  -webkit-appearance: none; appearance: none; height: 30px; background: transparent; cursor: pointer; touch-action: pan-y;
+}
+.sim-controls input[type=range]::-webkit-slider-runnable-track {
+  height: 8px; border-radius: 99px; background: linear-gradient(90deg, var(--accent), var(--line));
+}
+.sim-controls input[type=range]::-moz-range-track { height: 8px; border-radius: 99px; background: var(--line); }
+.sim-controls input[type=range]::-moz-range-progress { height: 8px; border-radius: 99px; background: var(--accent); }
+.sim-controls input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 26px; height: 26px; margin-top: -9px; border-radius: 50%;
+  background: var(--accent); border: 3px solid var(--bg); box-shadow: 0 0 0 1px var(--accent), 0 0 14px var(--accent);
+}
+.sim-controls input[type=range]::-moz-range-thumb {
+  width: 22px; height: 22px; border-radius: 50%; background: var(--accent); border: 3px solid var(--bg); box-shadow: 0 0 14px var(--accent);
+}
+.sim-controls input[type=range]:active::-webkit-slider-thumb { transform: scale(1.15); }
+.sim-controls input[type=checkbox] { width: 20px; height: 20px; accent-color: var(--accent); }
+.sim-controls label span { font-variant-numeric: tabular-nums; }
+@media (max-width: 700px) {
+  .sim { padding: 12px; margin-left: -6px; margin-right: -6px; }
+  .sim-controls { gap: 10px 16px; }
+  .sim-controls label { min-width: 100%; }
+  .sim-controls label.chk { min-width: 0; }
+  .sim-controls input[type=range] { width: 100%; }
+  .sim-controls select { width: 100%; min-height: 40px; }
+  .sim button { min-height: 42px; }
+}

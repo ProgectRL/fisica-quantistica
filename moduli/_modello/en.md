@@ -12,9 +12,13 @@ The full story, with examples and links to other modules, e.g. [double slit](#/m
 
 What to try in the simulation.
 
+:::approfondito
+
 ## Key formulas
 
 $$E = h\nu$$
+
+:::
 
 ## A bit of history
 
